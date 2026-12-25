@@ -4,3 +4,5 @@
 # NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
 DOMAIN,geetest.datasink.sensorsdata.cn
 DOMAIN-SUFFIX,geetest.com
+DOMAIN-SUFFIX,geevisit.com
+DOMAIN-SUFFIX,gsensebot.com

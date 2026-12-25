@@ -11,12 +11,15 @@
 %APPEND% api.maoyan.com
 %APPEND% api.zhihu.com
 %APPEND% api2.yaduo.com
+%APPEND% app.homeinns.com
 %APPEND% capi.lkcoffee.com
+%APPEND% cn-acs.m.cainiao.com
 %APPEND% digital.hilton.com.cn
 %APPEND% dynamicad.kfc.com.cn
 %APPEND% dynamicad.pizzahut.com.cn
 %APPEND% hweb-manager.huazhu.com
 %APPEND% hwy-gapi.bestwehotel.com
+%APPEND% www-yxapp.feiniu.com
 %APPEND% yk-ssp.ad.youku.com
 *.126.net
 *.163.com
@@ -79,6 +82,8 @@
 *.luckincoffeecdn.com
 *.m.163
 *.m.163.com
+*.m.taobao
+*.mcd.cn
 *.mgtv.com
 *.miguvideo.com
 *.mkt-gateway.tuhu
@@ -206,6 +211,7 @@ access.if.iqiyi.com
 access.mypikpak.com
 access.video.qq.com
 account.huami.com
+acs-m.conso.cainiao.com
 acs-m.freshippo.com
 acs-m.taobao.com
 acs.m.freshippo.com
@@ -258,6 +264,7 @@ agn.aty.sohu.com
 ahzs10000.com
 ai.amap.com
 aiagent.kfc.com.cn
+aiguide-yxapp.feiniu.com
 aimg.babytreeimg.com
 air.tb.ele.me
 aisubtitle.hdslb.com
@@ -418,8 +425,10 @@ api.zhihu.com
 api.zjypp7x.com
 api1.cghhqca.cc
 api2.helper.qq.com
+api2.mcd.cn
 api2.yaduo.com
 api3.cls.cn
+api3.mcd.cn
 api4.bybutter.com
 api5.youonbike.com
 apicloud.zol.com.cn
@@ -443,6 +452,7 @@ apiwz.midukanshu.com
 apk.tw
 app-api.niu.com
 app-api.smzdm.com
+app-core.homeinns.com
 app-gw.csdn.net
 app-izz.zhengzhou.gov.cn
 app-sc.miguvideo.com
@@ -575,9 +585,11 @@ capis*.didapinche.com
 capis-d.didapinche.com
 capis.didapinche.com
 capisk.lkcoffee.com
+capital-yxapp.feiniu.com
 cappapi.alittle-tea.com
 capps.three.com.hk
 cards.iqiyi.com
+cart-yxapp.feiniu.com
 catdot.dianping.com
 catfront.dianping.com
 cauth.pupuapi.com
@@ -629,6 +641,8 @@ cms.daydaycook.com.cn
 cmsapi.wifi8.com
 cmsfile.wifi8.com
 cn-acs.m.cainiao.com
+cn-lde-mtop.cainiao.com
+cnactivitycenter-mtop.cainiao.com
 cntv.cn
 coco-com.e.verystar.net
 comic.321mh.com
@@ -716,6 +730,7 @@ e.189.cn
 e.dangdang.com
 e.dlife.cn
 e.weather.com.cn
+e2e-mtop.cainiao.com
 easyreadfs.nosdn.127.net
 ec-bot-obs.line-scdn.net
 ec.ems.com.cn
@@ -842,6 +857,7 @@ hk.fd-api.com
 hkj178.com
 hlwxx.com
 hmbaby.simshine.cn
+home-bff-mtop.cainiao.com
 home.m.jd.com
 home.mi.com
 home.umetrip.com
@@ -1044,6 +1060,8 @@ me-api.jd.com
 me.bz.mgtv.com
 mea.meitudata.com
 media.qyer.com
+membase-yxapp.feiniu.com
+member-yxapp.feiniu.com
 member.alipan.com
 member.lxjchina.com.cn
 message.shuqireader.com
@@ -1087,6 +1105,8 @@ mobile.ximalaya.com
 mobile.yangkeduo.com
 mobileapi.ly.com
 mobileapi.xiamenair.com
+mobilegw-sibling.alipay.com
+mobilegw.alipay.com
 mobilehera.ximalaya.com
 mobilehotelapi.elong.com
 mobileso.bz.mgtv.com
@@ -1112,9 +1132,12 @@ my.ruanmei.com
 mystore-gw.watsonsvip.com.cn
 myusmile.online
 napi.ithome.com
+nbpushcenter-mtop.cainiao.com
 ndstatic.cdn.bcebos.com
 nebula.kuaishou.com
 nelo2-col.linecorp.com
+netflow-mtop.cainiao.com
+netflow-reply-mtop.cainiao.com
 new-app-api.ylyk.com
 new.vip.weibo.cn
 new.vip.weibo.com
@@ -1174,6 +1197,7 @@ p0.pipi.cn
 p1-lm.adukwai.com
 pacdn.m.stock.pingan.com
 page-info.zhihu.com
+page.cainiao.com
 pagead2.googleadservices.com
 pagead2.googlesyndication.com
 pan-api.bitqiu.com
@@ -1289,6 +1313,7 @@ sdk1xyajs.data.kuiniuca.com
 sdkapp.uve.weibo.com
 sdkquic.e.qq.com
 se-api.djiits.com
+search-yxapp.feiniu.com
 search.video.iqiyi.com
 search.ximalaya.com
 searchrecterm.kuwo.cn
@@ -1305,6 +1330,7 @@ sfo.mddcloud.com.cn
 sg.fd-api.com
 sh-gateway.shihuo.cn
 shcss.suning.com
+shop.bthhotels.com
 shop.laichon.com
 shopapi.io.mi.com
 sichuan.95504.net
@@ -1475,6 +1501,7 @@ wp3.lobdol.cn
 wq.02gk.com
 wq.jd.com
 wrapper.cyapi.cn
+www-yxapp.feiniu.com
 www.2xtj7.cn
 www.52pojie.cn
 www.baimaa.com

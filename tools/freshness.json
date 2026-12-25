@@ -1371,6 +1371,10 @@
   "date": "2026-12-12",
   "sha256": "769a5e142d57b881b94beccfddd429905fad3a5b5cd5a11b3c9f21de40549b8e"
  },
+ "rewrite/大润发优鲜-xingjiu29.snippet": {
+  "date": "2026-12-25",
+  "sha256": "c752e3475265f8fcf794ec248d6821fbcab71bf649891fd09a55709392633dd1"
+ },
  "rewrite/大疆商城.snippet": {
   "date": "2026-12-12",
   "sha256": "0c0bf074468d8b46d5d41c08c8d2bfaf7476683a68a6d864386a5209b50b8b53"
@@ -3102,6 +3106,10 @@
  "rewrite/饿了么.snippet": {
   "date": "2026-12-12",
   "sha256": "b0f092f464df745991f9bfb8148441af7d6a8e766a16902fda1d976a8ad745f1"
+ },
+ "rewrite/首旅如家-xingjiu29.snippet": {
+  "date": "2026-12-25",
+  "sha256": "37a746e140b1164661b8c770b505a9c83dfca27c50407016f751d7773fea7cec"
  },
  "rewrite/首旅如家.snippet": {
   "date": "2026-12-12",
