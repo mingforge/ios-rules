@@ -1,10 +1,10 @@
 # NAME: Anthropic
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-17 13:34:48
-# DOMAIN: 10
-# DOMAIN-SUFFIX: 33
-# TOTAL: 48
+# UPDATED: 2026-12-27 07:28:16
+# DOMAIN: 9
+# DOMAIN-SUFFIX: 32
+# TOTAL: 46
 DOMAIN,servd-anthropic-website.b-cdn.net
 DOMAIN-SUFFIX,anthropic.com
 DOMAIN-SUFFIX,claude.ai
@@ -13,7 +13,6 @@ DOMAIN-SUFFIX,claude.ai
 DOMAIN,anthropic-com.ghost.io
 DOMAIN,anthropic.auth0.com
 DOMAIN,anthropic.com.cdn.cloudflare.net
-DOMAIN,browser-intake-us5-datadoghq.com
 DOMAIN,cdn.growthbook.io
 DOMAIN,cdn.usefathom.com
 DOMAIN,http-intake.logs.us5.datadoghq.com
@@ -50,7 +49,6 @@ DOMAIN-SUFFIX,modelcontextprotocol.io
 DOMAIN-SUFFIX,modelcontextprotocol.net
 DOMAIN-SUFFIX,modelcontextprotocol.org
 DOMAIN-SUFFIX,muthos.com
-DOMAIN-SUFFIX,sentry.io
 DOMAIN-SUFFIX,sillylittleguy.org
 DOMAIN-SUFFIX,statsigapi.net
 IP-CIDR,160.79.104.0/21,no-resolve

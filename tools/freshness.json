@@ -2423,6 +2423,10 @@
   "date": "2026-12-18",
   "sha256": "3f5fcb5bb87c9b3d033f0901a1180d8970fd95fe76cb659fce4b8a59c2addc30"
  },
+ "rewrite/百度地图-xingjiu29.snippet": {
+  "date": "2026-12-26",
+  "sha256": "58fb0d3b670fe0199a5454510567e5ff5e4f0d4db24cafbbd5b2bef5f5abfc12"
+ },
  "rewrite/百度地图.snippet": {
   "date": "2026-12-12",
   "sha256": "2daba4f93646a7dea15d290b60e2dc13884d52a74bffe78748fa9a92fe0631af"

@@ -19,6 +19,8 @@
 %APPEND% dynamicad.pizzahut.com.cn
 %APPEND% hweb-manager.huazhu.com
 %APPEND% hwy-gapi.bestwehotel.com
+%APPEND% mapi.dianping.com
+%APPEND% newclient.map.baidu.com
 %APPEND% www-yxapp.feiniu.com
 %APPEND% yk-ssp.ad.youku.com
 *.126.net
@@ -967,6 +969,7 @@ lan.line.me
 laoguikeji.cn
 lawsonapi.yorentown.com
 lban.spdb.com.cn
+lbsugc.cdn.bcebos.com
 lcen.xiaote.net
 lchttpapi.xczim.com
 learn.chaoxing.com
@@ -1028,6 +1031,7 @@ manga.bilibili.com
 mangaapi.manhuaren.com
 manhattan.webapp.xiaojukeji.com
 maomicd.com
+map-push.cdn.bcebos.com
 map.kfc.com.cn
 mapi-app.bestpay.com.cn
 mapi.appvipshop.com
@@ -1132,6 +1136,7 @@ my.ruanmei.com
 mystore-gw.watsonsvip.com.cn
 myusmile.online
 napi.ithome.com
+navimso.map.baidu.com
 nbpushcenter-mtop.cainiao.com
 ndstatic.cdn.bcebos.com
 nebula.kuaishou.com
@@ -1552,6 +1557,7 @@ yingwangtech.info
 yingwangtech.net
 yk-ssp.ad.youku.com
 ymm56.com
+yongche.baidu.com
 youhui.95516.com
 youku-acs.m.taobao.com
 youtube.com

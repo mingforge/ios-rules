@@ -10,7 +10,6 @@ name = Anthropic
 2, anthropic.com.cn
 2, anthropic.team
 2, antspace.dev
-2, browser-intake-us5-datadoghq.com
 2, cdn.growthbook.io
 2, cdn.usefathom.com
 2, chatbotclaude.com
@@ -40,7 +39,6 @@ name = Anthropic
 2, modelcontextprotocol.org
 2, muthos.com
 2, o1158394.ingest.us.sentry.io
-2, sentry.io
 2, servd-anthropic-website.b-cdn.net
 2, sillylittleguy.org
 2, statsigapi.net
