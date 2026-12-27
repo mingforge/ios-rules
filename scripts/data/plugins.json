@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-26T21:36:55Z",
+  "generatedAt": "2026-12-27T22:00:42Z",
   "owner": "xingjiu29",
   "telegram": "https://t.me/XinG9102",
-  "count": 32,
+  "count": 33,
   "plugins": [
     {
       "id": "1688",
@@ -228,7 +228,7 @@
         }
       ],
       "mitm": [
-        "*.gds.alibabadns.com",
+        "acs.m.taobao.com.gds.alibabadns.com",
         "acs.m.taobao.com",
         "amdc.m.taobao.com"
       ]
@@ -239,7 +239,7 @@
       "repoUrl": "https://github.com/xingjiu29/BaiduMap",
       "branch": "main",
       "name": "百度地图去广告",
-      "desc": "移除开屏广告、首页横幅广告、底栏想出门先问我、底栏打车首页横幅广告、底栏打车「六折起」/详情页底部「特惠」角标与「一键打车立享优惠/酒店预订7折起」浮条/搜索联想「特惠打车领券」横条/路线「车道级焕新/AI副驾进化」气泡/打车页「超划算」/搜索「双旦」/我的店铺「抄底价」角标、登录有好礼与打车页弹窗、地点详情页头部「上古王冠」等游戏与酒店横幅广告及 CPC 广告、路线规划页「司乘安全保障」保险与「终点附近优惠酒店推荐」广告、我的页签到/天天领钱/出行保/借钱/热门活动/皮肤浮窗；非广告模块提供 15 个独立开关 关闭即可恢复",
+      "desc": "移除开屏广告、首页横幅广告、底栏「出行问想想」、底栏「打车」、首页横幅广告、底栏打车「六折起」/详情页底部「特惠」角标与「一键打车立享优惠/酒店预订7折起」浮条/搜索联想「特惠打车领券」横条/路线「车道级焕新/AI副驾进化」气泡/打车页「超划算」/搜索「双旦」/我的店铺「抄底价」角标、登录有好礼与打车页弹窗、地点详情页头部「上古王冠」等游戏与酒店横幅广告及 CPC 广告、路线规划页「司乘安全保障」保险与「终点附近优惠酒店推荐」广告、我的页签到/天天领钱/出行保/借钱/热门活动/皮肤浮窗；非广告模块提供 15 个独立开关 关闭即可恢复",
       "author": "杏九",
       "icon": "https://raw.githubusercontent.com/xingjiu29/BaiduMap/main/BaiduMap.png",
       "tag": "去广告",
@@ -247,8 +247,8 @@
       "loonVersion": "3.5.3(1014)",
       "appVersion": "V22.4.0",
       "original": "",
-      "updatedAt": "2026-12-26T16:57:24+00:00",
-      "tgPostUrl": "https://t.me/XinG9102/84",
+      "updatedAt": "2026-12-26T14:17:10+00:00",
+      "tgPostUrl": "https://t.me/XinG9102/83",
       "clients": [
         "loon",
         "surge",
@@ -1144,6 +1144,49 @@
       "mitm": [
         "superapp.kiwa-tech.com",
         "superapp-public.kiwa-tech.com"
+      ]
+    },
+    {
+      "id": "BurgerKing",
+      "repo": "BurgerKing",
+      "repoUrl": "https://github.com/xingjiu29/BurgerKing",
+      "branch": "main",
+      "name": "汉堡王中国去广告",
+      "desc": "移除弹窗广告、首页顶部轮播、首页国王卡推广横幅、首页热门活动卡片、首页活动浮窗/新人专享券/推广通知条、优惠页顶部推广横幅、点餐页顶部推广横幅与弹窗广告、点餐券包横幅与搜索热词、订单详情页与支付页广告及商城页国王卡横幅",
+      "author": "杏九",
+      "icon": "https://raw.githubusercontent.com/xingjiu29/BurgerKing/main/BurgerKing.png",
+      "tag": "去广告",
+      "homepage": "https://t.me/XinG9102",
+      "loonVersion": "3.5.3(1014)",
+      "appVersion": "V2.1.11",
+      "original": "",
+      "updatedAt": "2026-12-27T15:22:24+00:00",
+      "tgPostUrl": "https://t.me/XinG9102/87",
+      "clients": [
+        "loon",
+        "surge",
+        "qx"
+      ],
+      "urls": {
+        "loon": "https://raw.githubusercontent.com/xingjiu29/BurgerKing/main/BurgerKing.plugin",
+        "surge": "https://raw.githubusercontent.com/xingjiu29/BurgerKing/main/BurgerKing.sgmodule",
+        "qx": "https://raw.githubusercontent.com/xingjiu29/BurgerKing/main/BurgerKing.snippet",
+        "list": null
+      },
+      "files": [
+        "BurgerKing.js",
+        "BurgerKing.plugin",
+        "BurgerKing.png",
+        "BurgerKing.sgmodule",
+        "BurgerKing.snippet",
+        "README.md"
+      ],
+      "arguments": [],
+      "mitm": [
+        "bdp-api.bkchina.cn",
+        "bdp-cdn.bkchina.cn",
+        "saas.e-pointchina.com.cn",
+        "k8s-log-ca01611ad81414ceeb6e7da0916de6f6b.cn-shanghai.log.aliyuncs.com"
       ]
     },
     {

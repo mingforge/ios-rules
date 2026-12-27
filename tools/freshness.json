@@ -647,6 +647,10 @@
   "date": "2026-12-18",
   "sha256": "045e163dee8816b865662928d8b5326c8036dfcc610a83847fb58f18af874da7"
  },
+ "rewrite/Youtube_(Music)_Enhance.snippet": {
+  "date": "2026-12-27",
+  "sha256": "ad8a02f9d2bb7b21cb8898a0d5e49564f260899352439409e8ca4e11e2a8a831"
+ },
  "rewrite/ZAKER新闻.snippet": {
   "date": "2026-12-12",
   "sha256": "6392daafe80f4433e8b0cc0bb568f80018c8f31ad20de450a01cf8222b1b3497"
@@ -2163,6 +2167,10 @@
   "date": "2026-12-12",
   "sha256": "ef6358c3f11bb2debef325deff54caff76ec4bff9fa98876c094ae89a9a1a40a"
  },
+ "rewrite/汉堡王中国-xingjiu29.snippet": {
+  "date": "2026-12-27",
+  "sha256": "bbdf5b8e845a0c9b90bf39e9140e000ceccedf0af8b691b826e31d78197619a3"
+ },
  "rewrite/江苏银行.snippet": {
   "date": "2026-12-12",
   "sha256": "b78e5292f07796615d0cca988b6b0cfd01ecb2a2992f5ef5a70d836dd1380ec8"
@@ -2424,8 +2432,8 @@
   "sha256": "3f5fcb5bb87c9b3d033f0901a1180d8970fd95fe76cb659fce4b8a59c2addc30"
  },
  "rewrite/百度地图-xingjiu29.snippet": {
-  "date": "2026-12-26",
-  "sha256": "58fb0d3b670fe0199a5454510567e5ff5e4f0d4db24cafbbd5b2bef5f5abfc12"
+  "date": "2026-12-27",
+  "sha256": "b234f68990496f01149915d74b4131e04b5cf86cea5de313ade3a28a0b920651"
  },
  "rewrite/百度地图.snippet": {
   "date": "2026-12-12",
@@ -2444,8 +2452,8 @@
   "sha256": "315a2bca467f09e20cf5e4282e86578bed4181631ee27292e2cce991be764159"
  },
  "rewrite/百度贴吧-nekosayax.snippet": {
-  "date": "2026-12-23",
-  "sha256": "e4cf0ce5c52f922b22b11e55b3470cda2b8e2f521b5361a381a4cb0079e04ad7"
+  "date": "2026-12-27",
+  "sha256": "eb01fde0131f73f1c90b47d083e4c3f5a358fc10863f97f9b44dc7d2fc09f47f"
  },
  "rewrite/百度贴吧.snippet": {
   "date": "2026-12-12",
