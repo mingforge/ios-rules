@@ -1,11 +1,11 @@
 # NAME: Gemini
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-27 07:28:14
-# DOMAIN: 34
+# UPDATED: 2026-12-29 10:48:37
+# DOMAIN: 35
 # DOMAIN-KEYWORD: 3
-# DOMAIN-SUFFIX: 33
-# TOTAL: 70
+# DOMAIN-SUFFIX: 37
+# TOTAL: 75
 DOMAIN,ai.google.dev
 DOMAIN,alkalimakersuite-pa.clients6.google.com
 DOMAIN,makersuite.google.com
@@ -50,6 +50,7 @@ DOMAIN,notebooklm-pa.googleapis.com
 DOMAIN,notebooklm.googleapis.com
 DOMAIN,proactivebackend-pa.googleapis.com
 DOMAIN,robinfrontend-pa.googleapis.com
+DOMAIN,stitch.googleapis.com
 DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
 DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
 DOMAIN-SUFFIX,ai.dev
@@ -61,6 +62,7 @@ DOMAIN-SUFFIX,antigravity.google
 DOMAIN-SUFFIX,antigravity.google.com
 DOMAIN-SUFFIX,flow.google
 DOMAIN-SUFFIX,flow.google.com
+DOMAIN-SUFFIX,flowmusic.app
 DOMAIN-SUFFIX,g.ai
 DOMAIN-SUFFIX,gemini.google
 DOMAIN-SUFFIX,gemini.gstatic.com
@@ -77,5 +79,8 @@ DOMAIN-SUFFIX,notebooklm.google
 DOMAIN-SUFFIX,notebooklm.google.com
 DOMAIN-SUFFIX,opal.google
 DOMAIN-SUFFIX,opal.google.com
+DOMAIN-SUFFIX,producer.ai
+DOMAIN-SUFFIX,riffusion.com
+DOMAIN-SUFFIX,stitch.google.com
 DOMAIN-SUFFIX,stitch.withgoogle.com
 # ===== END AUTO-MERGED =====

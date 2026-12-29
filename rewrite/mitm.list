@@ -18,10 +18,12 @@
 %APPEND% digital.hilton.com.cn
 %APPEND% dynamicad.kfc.com.cn
 %APPEND% dynamicad.pizzahut.com.cn
+%APPEND% gw.chagee.com
 %APPEND% hweb-manager.huazhu.com
 %APPEND% hwy-gapi.bestwehotel.com
 %APPEND% mapi.dianping.com
 %APPEND% newclient.map.baidu.com
+%APPEND% portal-portm.meituan.com
 %APPEND% www-yxapp.feiniu.com
 %APPEND% yk-ssp.ad.youku.com
 *.126.net
@@ -309,6 +311,7 @@ api-pay.soulapp.cn
 api-pt.chuangyuejoy.com
 api-release.wuta-cam.com
 api-sams.walmartmobile.cn
+api-sea.chagee.com
 api-shoulei-ssl.xunlei.com
 api-takumi.mihoyo.com
 api-user.soulapp.cn
@@ -833,6 +836,7 @@ gw-passenger.01zhuanche.com
 gw.aihuishou.com
 gw.alicdn.com
 gw.api.ddxq.mobi
+gw.chagee.com
 gw.chuangkit.com
 gw.csdn.net
 gw.kaola.com
@@ -840,6 +844,7 @@ gw.line.naver.jp
 gw.xiaocantech.com
 gw3.ykccn.com
 gz.gongzijx.com
+h.meituan.com
 h5.bianlifeng.com
 h5.ele.me
 h5.meruki.cn
@@ -851,6 +856,7 @@ haojia-api.smzdm.com
 haojia.m.smzdm.com
 hb-boom.api.mgtv.com
 hc-ssp.sm.cn
+hcapi.waimai.meituan.com
 hcz-member.pingan.com.cn
 hd.xiaojukeji.com
 hdgateway.zto.com
@@ -885,6 +891,7 @@ hwy-gapi.bestwehotel.com
 hz.yxzq.com
 i.meituan.com
 i.video.qq.com
+i.waimai.meituan.com
 i.ys7.com
 i0.hdslb.com
 i1.hoopchina.com.cn
@@ -1025,6 +1032,7 @@ m5.amap.com
 ma-adx.ctrip.com
 ma.ofo.com
 mada-travel.17u.cn
+mads.meituan.com
 mage.if.qidian.com
 magev6.if.qidian.com
 maicai.api.ddxq.mobi
@@ -1125,6 +1133,8 @@ mp.weixin.qq.com
 mpcs.suning.com
 mpos-pic.helipay.com
 mps.95508.com
+mquic-default.meituan.com
+mquic-mt.meituan.com
 mres.aibank.com
 mrobot.pcauto.com.cn
 mrobot.pconline.com.cn
@@ -1312,6 +1322,7 @@ saas.e-pointchina.com.cn
 sad.tuisong.baidu.com
 sapi.beingfine.cn
 sapphire.api.microsoftapp.net
+scapi.waimai.meituan.com
 scdn.line-apps.com
 sch.line.me
 sdapi.4zu76s.com
@@ -1340,6 +1351,11 @@ sf3-be-pack.pglstatp-toutiao.com
 sfo.mddcloud.com.cn
 sg.fd-api.com
 sh-gateway.shihuo.cn
+shark-default.meituan.com
+shark-mt.meituan.com
+shark-wm.meituan.com
+shark-wm.sankuai.com
+shark.dianping.com
 shcss.suning.com
 shop.bthhotels.com
 shop.laichon.com
@@ -1366,6 +1382,7 @@ sports.lifesense.com
 sports.ssp.qq.com
 sports3.gtimg.com
 sq.sljkj.com
+sqt.meituan.com
 ss0.bdstatic.com
 sso.ifanr.com
 ssp.dzh.com.cn
@@ -1494,6 +1511,7 @@ web.doorzo.cn
 web.meituan.com
 web2.realtech-inc.com
 webapi.qmai.cn
+webapiga.qmai.cn
 webappcfg.paas.cmbchina.com
 webboot.zhangyue.com
 webcast-open.douyin.com

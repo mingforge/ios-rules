@@ -31,6 +31,7 @@ HOST,notebooklm-pa.googleapis.com,Proxy
 HOST,notebooklm.googleapis.com,Proxy
 HOST,proactivebackend-pa.googleapis.com,Proxy
 HOST,robinfrontend-pa.googleapis.com,Proxy
+HOST,stitch.googleapis.com,Proxy
 HOST,webchannel-alkalimakersuite-pa.clients.google.com,Proxy
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,Proxy
 HOST-SUFFIX,ai.dev,Proxy
@@ -62,4 +63,5 @@ HOST-SUFFIX,notebooklm.google,Proxy
 HOST-SUFFIX,notebooklm.google.com,Proxy
 HOST-SUFFIX,opal.google,Proxy
 HOST-SUFFIX,opal.google.com,Proxy
+HOST-SUFFIX,stitch.google.com,Proxy
 HOST-SUFFIX,stitch.withgoogle.com,Proxy

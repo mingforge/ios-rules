@@ -34,6 +34,7 @@ name = Gemini
 2, deepmind.google
 2, flow.google
 2, flow.google.com
+2, flowmusic.app
 2, g.ai
 2, geller-pa.googleapis.com
 2, gemini.google
@@ -59,7 +60,11 @@ name = Gemini
 2, opal.google
 2, opal.google.com
 2, proactivebackend-pa.googleapis.com
+2, producer.ai
+2, riffusion.com
 2, robinfrontend-pa.googleapis.com
+2, stitch.google.com
+2, stitch.googleapis.com
 2, stitch.withgoogle.com
 2, webchannel-alkalimakersuite-pa.clients.google.com
 2, webchannel-alkalimakersuite-pa.clients6.google.com

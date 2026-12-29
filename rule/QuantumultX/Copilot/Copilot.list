@@ -1,13 +1,13 @@
 # NAME: Copilot
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-27 07:27:24
-# HOST: 310
+# UPDATED: 2026-12-29 10:47:56
+# HOST: 311
 # HOST-KEYWORD: 6
-# HOST-SUFFIX: 538
+# HOST-SUFFIX: 539
 # IP-ASN: 2
 # IP-CIDR: 4
-# TOTAL: 862
+# TOTAL: 864
 HOST,api.msn.com,Copilot
 HOST,api.statsig.com,Copilot
 HOST,assets.msn.com,Copilot
@@ -277,6 +277,7 @@ HOST,sso.xfyun.cn,Copilot
 HOST,static-oiioii-sg.hogiai.cn,Copilot
 HOST,static-openstorage.xfyousheng.com,Copilot
 HOST,static.aiquickdraw.com,Copilot
+HOST,stitch.googleapis.com,Copilot
 HOST,storage.googleapis.com,Copilot
 HOST,tc-nj-backend-ms-pub-cdn.mobvoi.com,Copilot
 HOST,tempfile.aiquickdraw.com,Copilot
@@ -789,6 +790,7 @@ HOST-SUFFIX,starling.zijieapi.com,Copilot
 HOST-SUFFIX,statsigapi.net,Copilot
 HOST-SUFFIX,stepfun.ai,Copilot
 HOST-SUFFIX,stepfun.com,Copilot
+HOST-SUFFIX,stitch.google.com,Copilot
 HOST-SUFFIX,stitch.withgoogle.com,Copilot
 HOST-SUFFIX,suno.ai,Copilot
 HOST-SUFFIX,suno.com,Copilot

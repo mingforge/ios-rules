@@ -2452,8 +2452,8 @@
   "sha256": "315a2bca467f09e20cf5e4282e86578bed4181631ee27292e2cce991be764159"
  },
  "rewrite/百度贴吧-nekosayax.snippet": {
-  "date": "2026-12-27",
-  "sha256": "eb01fde0131f73f1c90b47d083e4c3f5a358fc10863f97f9b44dc7d2fc09f47f"
+  "date": "2026-12-29",
+  "sha256": "649bfd00c41b18c64adf6e96ddd5acce17a58fbcfb12952031c8890636624b80"
  },
  "rewrite/百度贴吧.snippet": {
   "date": "2026-12-12",
@@ -2528,8 +2528,8 @@
   "sha256": "4ddb4e431970de77a5ed73bec7f36a8976f3ad2c1f6e36de70134094f3095b3e"
  },
  "rewrite/知乎-xingjiu29.snippet": {
-  "date": "2026-12-19",
-  "sha256": "b68d53fe7cc4265b25580959c08ff320cc309352bc1bbe6a4c1ef0be432bf7d2"
+  "date": "2026-12-29",
+  "sha256": "8f24c70129605e9699c7fa05d61b9060330ea06d27d9251d07ff06b2ab01b223"
  },
  "rewrite/知乎.snippet": {
   "date": "2026-12-12",
@@ -2674,6 +2674,10 @@
  "rewrite/美团充电宝小程序.snippet": {
   "date": "2026-12-12",
   "sha256": "483650dcb19d505af35fe16bdfd074979ec0b3c44d7a45c29b4f3da678297058"
+ },
+ "rewrite/美团外卖-xingjiu29.snippet": {
+  "date": "2026-12-29",
+  "sha256": "7fc5309f5d3b510b45482009e063d8b28c14e85537114880369c015da11f0e68"
  },
  "rewrite/美图秀秀.snippet": {
   "date": "2026-12-12",
@@ -3074,6 +3078,10 @@
  "rewrite/雪球.snippet": {
   "date": "2026-12-12",
   "sha256": "a9a583038d9c3e7364f7ca69886a9ac6d0d287796b826a178a12619d40b76f20"
+ },
+ "rewrite/霸王茶姬-xingjiu29.snippet": {
+  "date": "2026-12-28",
+  "sha256": "a09f52f72cb5d183226ac03840fa1bb4d452fcf8618fd33f95b4039acb146937"
  },
  "rewrite/韩剧TV.snippet": {
   "date": "2026-12-12",

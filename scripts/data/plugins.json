@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-27T22:00:42Z",
+  "generatedAt": "2026-12-28T16:04:11Z",
   "owner": "xingjiu29",
   "telegram": "https://t.me/XinG9102",
-  "count": 33,
+  "count": 35,
   "plugins": [
     {
       "id": "1688",
@@ -231,6 +231,49 @@
         "acs.m.taobao.com.gds.alibabadns.com",
         "acs.m.taobao.com",
         "amdc.m.taobao.com"
+      ]
+    },
+    {
+      "id": "CHAGEE",
+      "repo": "CHAGEE",
+      "repoUrl": "https://github.com/xingjiu29/CHAGEE",
+      "branch": "main",
+      "name": "霸王茶姬去广告",
+      "desc": "适配霸王茶姬微信/支付宝小程序、CHAGEE HK 及 CHAGEE 移除开屏广告、弹窗广告、悬浮挂件、首页轮播与活动横幅、点单页横幅、我的页腰部横幅及数据埋点 (不推荐大陆APP使用本插件）",
+      "author": "杏九",
+      "icon": "https://raw.githubusercontent.com/xingjiu29/CHAGEE/main/CHAGEE.png",
+      "tag": "去广告",
+      "homepage": "https://t.me/XinG9102",
+      "loonVersion": "3.5.3(1014)",
+      "appVersion": "V3.51.0",
+      "original": "",
+      "updatedAt": "2026-12-28T09:22:40+00:00",
+      "tgPostUrl": "https://t.me/XinG9102/88",
+      "clients": [
+        "loon",
+        "surge",
+        "qx"
+      ],
+      "urls": {
+        "loon": "https://raw.githubusercontent.com/xingjiu29/CHAGEE/main/CHAGEE.plugin",
+        "surge": "https://raw.githubusercontent.com/xingjiu29/CHAGEE/main/CHAGEE.sgmodule",
+        "qx": "https://raw.githubusercontent.com/xingjiu29/CHAGEE/main/CHAGEE.snippet",
+        "list": null
+      },
+      "files": [
+        "CHAGEE.js",
+        "CHAGEE.plugin",
+        "CHAGEE.png",
+        "CHAGEE.sgmodule",
+        "CHAGEE.snippet",
+        "README.md"
+      ],
+      "arguments": [],
+      "mitm": [
+        "gw.chagee.com",
+        "api-sea.chagee.com",
+        "miniapp.qmai.cn",
+        "webapiga.qmai.cn"
       ]
     },
     {
@@ -1807,6 +1850,107 @@
         "ad.maoyan.com",
         "portal-portm.meituan.com",
         "mapi.dianping.com"
+      ]
+    },
+    {
+      "id": "Meituan-Waimai",
+      "repo": "Meituan-Waimai",
+      "repoUrl": "https://github.com/xingjiu29/Meituan-Waimai",
+      "branch": "main",
+      "name": "美团外卖去广告",
+      "desc": "移除开屏广告、首页弹窗/二楼/搜索轮播/角标/信息流广告与运营卡、搜索热榜、频道页/闪购页/买药页/订单详情页广告与推荐、我的页神券与食安横幅及底部猜你喜欢，并提供底栏神券与我的页模块独立开关",
+      "author": "杏九",
+      "icon": "https://raw.githubusercontent.com/xingjiu29/Meituan-Waimai/main/Meituan%20Waimai.png",
+      "tag": "去广告",
+      "homepage": "https://t.me/XinG9102",
+      "loonVersion": "3.5.3(1014)",
+      "appVersion": "V8.89.0",
+      "original": "",
+      "updatedAt": "2026-12-28T15:06:44+00:00",
+      "tgPostUrl": "https://t.me/XinG9102/89",
+      "clients": [
+        "loon",
+        "surge",
+        "qx"
+      ],
+      "urls": {
+        "loon": "https://raw.githubusercontent.com/xingjiu29/Meituan-Waimai/main/Meituan%20Waimai.plugin",
+        "surge": "https://raw.githubusercontent.com/xingjiu29/Meituan-Waimai/main/Meituan%20Waimai.sgmodule",
+        "qx": "https://raw.githubusercontent.com/xingjiu29/Meituan-Waimai/main/Meituan%20Waimai.snippet",
+        "list": null
+      },
+      "files": [
+        "Meituan Waimai.js",
+        "Meituan Waimai.plugin",
+        "Meituan Waimai.png",
+        "Meituan Waimai.sgmodule",
+        "Meituan Waimai.snippet",
+        "README.md"
+      ],
+      "arguments": [
+        {
+          "key": "hide_tab_shenquan",
+          "type": "switch",
+          "default": "true",
+          "tag": "隐藏底栏神券",
+          "desc": "隐藏首页底部导航栏神券标签"
+        },
+        {
+          "key": "hide_mine_assets",
+          "type": "switch",
+          "default": "true",
+          "tag": "隐藏我的资产",
+          "desc": "隐藏我的页我的资产模块"
+        },
+        {
+          "key": "hide_mine_wallet",
+          "type": "switch",
+          "default": "true",
+          "tag": "隐藏我的钱包",
+          "desc": "隐藏我的页我的钱包模块"
+        },
+        {
+          "key": "hide_mine_recommend",
+          "type": "switch",
+          "default": "true",
+          "tag": "隐藏我的更多推荐",
+          "desc": "隐藏我的页更多推荐模块"
+        },
+        {
+          "key": "hide_mine_favorite",
+          "type": "switch",
+          "default": "false",
+          "tag": "隐藏我的收藏",
+          "desc": "隐藏我的页我的收藏模块"
+        },
+        {
+          "key": "hide_mine_functions",
+          "type": "switch",
+          "default": "false",
+          "tag": "隐藏我的功能",
+          "desc": "隐藏我的页我的功能模块"
+        },
+        {
+          "key": "hide_mine_services",
+          "type": "switch",
+          "default": "false",
+          "tag": "隐藏我的服务",
+          "desc": "隐藏我的页我的服务模块"
+        }
+      ],
+      "mitm": [
+        "portal-portm.meituan.com",
+        "h.meituan.com",
+        "wmapi.meituan.com",
+        "scapi.waimai.meituan.com",
+        "hcapi.waimai.meituan.com",
+        "i.waimai.meituan.com",
+        "sqt.meituan.com",
+        "mads.meituan.com",
+        "httpdns.meituan.com",
+        "httpdnsvip.meituan.com",
+        "httpdnsmultiapi.meituan.com",
+        "httpdnsmultiapivip.meituan.com"
       ]
     },
     {
@@ -3537,14 +3681,14 @@
           "type": "switch",
           "default": "true",
           "tag": "回答-其他问题与推荐文章",
-          "desc": "保留原问题全部回答，仅隐藏下翻出现的其他问题与推荐文章"
+          "desc": "保留原问题全部回答，仅隐藏往下翻出现的其他问题与推荐文章"
         },
         {
           "key": "ansNextAll",
           "type": "switch",
           "default": "false",
           "tag": "回答-隐藏下方全部回答与推荐",
-          "desc": "开启后只看当前回答或文章，隐藏下方所有其他回答与推荐（默认保留）"
+          "desc": "开启后只看当前回答或文章 隐藏下方所有其他回答与推荐（默认保留）"
         },
         {
           "key": "pinSearch",

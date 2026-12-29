@@ -1,11 +1,11 @@
 # NAME: Gemini
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-27 07:27:21
-# HOST: 34
+# UPDATED: 2026-12-29 10:47:55
+# HOST: 35
 # HOST-KEYWORD: 3
-# HOST-SUFFIX: 33
-# TOTAL: 70
+# HOST-SUFFIX: 37
+# TOTAL: 75
 HOST,ai.google.dev,Gemini
 HOST,alkalimakersuite-pa.clients6.google.com,Gemini
 HOST,makersuite.google.com,Gemini
@@ -50,6 +50,7 @@ HOST,notebooklm-pa.googleapis.com,Gemini
 HOST,notebooklm.googleapis.com,Gemini
 HOST,proactivebackend-pa.googleapis.com,Gemini
 HOST,robinfrontend-pa.googleapis.com,Gemini
+HOST,stitch.googleapis.com,Gemini
 HOST,webchannel-alkalimakersuite-pa.clients.google.com,Gemini
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,Gemini
 HOST-SUFFIX,ai.dev,Gemini
@@ -61,6 +62,7 @@ HOST-SUFFIX,antigravity.google,Gemini
 HOST-SUFFIX,antigravity.google.com,Gemini
 HOST-SUFFIX,flow.google,Gemini
 HOST-SUFFIX,flow.google.com,Gemini
+HOST-SUFFIX,flowmusic.app,Gemini
 HOST-SUFFIX,g.ai,Gemini
 HOST-SUFFIX,gemini.google,Gemini
 HOST-SUFFIX,gemini.gstatic.com,Gemini
@@ -77,5 +79,8 @@ HOST-SUFFIX,notebooklm.google,Gemini
 HOST-SUFFIX,notebooklm.google.com,Gemini
 HOST-SUFFIX,opal.google,Gemini
 HOST-SUFFIX,opal.google.com,Gemini
+HOST-SUFFIX,producer.ai,Gemini
+HOST-SUFFIX,riffusion.com,Gemini
+HOST-SUFFIX,stitch.google.com,Gemini
 HOST-SUFFIX,stitch.withgoogle.com,Gemini
 # ===== END AUTO-MERGED =====

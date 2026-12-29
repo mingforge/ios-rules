@@ -259,6 +259,7 @@ HOST,sso.xfyun.cn,GlobalAI
 HOST,static-oiioii-sg.hogiai.cn,GlobalAI
 HOST,static-openstorage.xfyousheng.com,GlobalAI
 HOST,static.aiquickdraw.com,GlobalAI
+HOST,stitch.googleapis.com,GlobalAI
 HOST,storage.googleapis.com,GlobalAI
 HOST,sydney.bing.com,GlobalAI
 HOST,tc-nj-backend-ms-pub-cdn.mobvoi.com,GlobalAI
@@ -794,6 +795,7 @@ HOST-SUFFIX,starling.zijieapi.com,GlobalAI
 HOST-SUFFIX,statsigapi.net,GlobalAI
 HOST-SUFFIX,stepfun.ai,GlobalAI
 HOST-SUFFIX,stepfun.com,GlobalAI
+HOST-SUFFIX,stitch.google.com,GlobalAI
 HOST-SUFFIX,stitch.withgoogle.com,GlobalAI
 HOST-SUFFIX,suno.ai,GlobalAI
 HOST-SUFFIX,suno.com,GlobalAI

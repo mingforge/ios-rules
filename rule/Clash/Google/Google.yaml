@@ -1,14 +1,14 @@
 # NAME: Google
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-25 07:57:20
-# DOMAIN: 261
+# UPDATED: 2026-12-29 10:48:00
+# DOMAIN: 268
 # DOMAIN-KEYWORD: 11
-# DOMAIN-SUFFIX: 1172
+# DOMAIN-SUFFIX: 1186
 # IP-CIDR: 4
 # IP-CIDR6: 1
 # PROCESS-NAME: 6
-# TOTAL: 1455
+# TOTAL: 1476
 payload:
   - DOMAIN,voice.telephony.goog
   - DOMAIN-SUFFIX,0emm.com
@@ -834,6 +834,7 @@ payload:
   - DOMAIN,gtm.oasisfeng.com
   - DOMAIN,i.pki.goog
   - DOMAIN,imasdk.googleapis.com
+  - DOMAIN,jnn-pa.googleapis.com
   - DOMAIN,labstailwind.pa.googleapis.com
   - DOMAIN,lens.l.google.com
   - DOMAIN,makersuite.google.com
@@ -956,6 +957,7 @@ payload:
   - DOMAIN,staging-controlbe.floonet.goog
   - DOMAIN,staging-databe.floonet.goog
   - DOMAIN,staging.databe.floonet.goog
+  - DOMAIN,stitch.googleapis.com
   - DOMAIN,tac.googleapis.com
   - DOMAIN,tools.google.com
   - DOMAIN,translate.googleapis.com
@@ -964,6 +966,7 @@ payload:
   - DOMAIN,wear.googleapis.com
   - DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
   - DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
+  - DOMAIN,wide-youtube.l.google.com
   - DOMAIN,www-google-analytics.l.google.com
   - DOMAIN,www-googletagmanager.l.google.com
   - DOMAIN,www.destinationurl.com
@@ -972,6 +975,10 @@ payload:
   - DOMAIN,www.pxcc.com
   - DOMAIN,www.recaptcha-cn.net
   - DOMAIN,www.recaptcha.net
+  - DOMAIN,youtube-ui.l.google.com
+  - DOMAIN,youtube.googleapis.com
+  - DOMAIN,youtubeembeddedplayer.googleapis.com
+  - DOMAIN,youtubei.googleapis.com
   - DOMAIN,yt3.googleusercontent.com
   - DOMAIN-KEYWORD,colab
   - DOMAIN-KEYWORD,developerprofiles
@@ -1269,6 +1276,7 @@ payload:
   - DOMAIN-SUFFIX,ssl-youtube.2cnt.net
   - DOMAIN-SUFFIX,static.doubleclick.net
   - DOMAIN-SUFFIX,stats.g.doubleclick.net
+  - DOMAIN-SUFFIX,stitch.google.com
   - DOMAIN-SUFFIX,stitch.withgoogle.com
   - DOMAIN-SUFFIX,suggestqueries.google.com
   - DOMAIN-SUFFIX,sv
@@ -1283,7 +1291,6 @@ payload:
   - DOMAIN-SUFFIX,vn
   - DOMAIN-SUFFIX,webpass.net
   - DOMAIN-SUFFIX,whats.new
-  - DOMAIN-SUFFIX,wide-youtube.l.google.com
   - DOMAIN-SUFFIX,wing.com
   - DOMAIN-SUFFIX,withyoutube.com
   - DOMAIN-SUFFIX,www-google-analytics.l.google.com
@@ -1319,11 +1326,16 @@ payload:
   - DOMAIN-SUFFIX,youtube.co.id
   - DOMAIN-SUFFIX,youtube.co.il
   - DOMAIN-SUFFIX,youtube.co.in
+  - DOMAIN-SUFFIX,youtube.co.it
   - DOMAIN-SUFFIX,youtube.co.jp
   - DOMAIN-SUFFIX,youtube.co.ke
   - DOMAIN-SUFFIX,youtube.co.kr
   - DOMAIN-SUFFIX,youtube.co.ma
+  - DOMAIN-SUFFIX,youtube.co.me
+  - DOMAIN-SUFFIX,youtube.co.ni
+  - DOMAIN-SUFFIX,youtube.co.nl
   - DOMAIN-SUFFIX,youtube.co.nz
+  - DOMAIN-SUFFIX,youtube.co.rs
   - DOMAIN-SUFFIX,youtube.co.th
   - DOMAIN-SUFFIX,youtube.co.tz
   - DOMAIN-SUFFIX,youtube.co.ug
@@ -1341,6 +1353,7 @@ payload:
   - DOMAIN-SUFFIX,youtube.com.br
   - DOMAIN-SUFFIX,youtube.com.by
   - DOMAIN-SUFFIX,youtube.com.co
+  - DOMAIN-SUFFIX,youtube.com.cy
   - DOMAIN-SUFFIX,youtube.com.do
   - DOMAIN-SUFFIX,youtube.com.ec
   - DOMAIN-SUFFIX,youtube.com.ee
@@ -1354,6 +1367,7 @@ payload:
   - DOMAIN-SUFFIX,youtube.com.hr
   - DOMAIN-SUFFIX,youtube.com.jm
   - DOMAIN-SUFFIX,youtube.com.jo
+  - DOMAIN-SUFFIX,youtube.com.kh
   - DOMAIN-SUFFIX,youtube.com.kw
   - DOMAIN-SUFFIX,youtube.com.lb
   - DOMAIN-SUFFIX,youtube.com.lv
@@ -1386,6 +1400,7 @@ payload:
   - DOMAIN-SUFFIX,youtube.cz
   - DOMAIN-SUFFIX,youtube.de
   - DOMAIN-SUFFIX,youtube.dk
+  - DOMAIN-SUFFIX,youtube.ec
   - DOMAIN-SUFFIX,youtube.ee
   - DOMAIN-SUFFIX,youtube.es
   - DOMAIN-SUFFIX,youtube.fi
@@ -1395,8 +1410,10 @@ payload:
   - DOMAIN-SUFFIX,youtube.gr
   - DOMAIN-SUFFIX,youtube.gt
   - DOMAIN-SUFFIX,youtube.hk
+  - DOMAIN-SUFFIX,youtube.hn
   - DOMAIN-SUFFIX,youtube.hr
   - DOMAIN-SUFFIX,youtube.hu
+  - DOMAIN-SUFFIX,youtube.id
   - DOMAIN-SUFFIX,youtube.ie
   - DOMAIN-SUFFIX,youtube.in
   - DOMAIN-SUFFIX,youtube.iq
@@ -1407,6 +1424,7 @@ payload:
   - DOMAIN-SUFFIX,youtube.kr
   - DOMAIN-SUFFIX,youtube.kz
   - DOMAIN-SUFFIX,youtube.la
+  - DOMAIN-SUFFIX,youtube.li
   - DOMAIN-SUFFIX,youtube.lk
   - DOMAIN-SUFFIX,youtube.lt
   - DOMAIN-SUFFIX,youtube.lu
@@ -1448,6 +1466,7 @@ payload:
   - DOMAIN-SUFFIX,youtube.ug
   - DOMAIN-SUFFIX,youtube.uy
   - DOMAIN-SUFFIX,youtube.vn
+  - DOMAIN-SUFFIX,youtubebrandcast.com
   - DOMAIN-SUFFIX,youtubeeducation.com
   - DOMAIN-SUFFIX,youtubeembeddedplayer.googleapis.com
   - DOMAIN-SUFFIX,youtubefanfest.com
@@ -1461,6 +1480,8 @@ payload:
   - DOMAIN-SUFFIX,youtubei.googleapis.com
   - DOMAIN-SUFFIX,youtubekids.com
   - DOMAIN-SUFFIX,youtubemobilesupport.com
+  - DOMAIN-SUFFIX,youtubemusic.com
+  - DOMAIN-SUFFIX,youtubetv.com
   - DOMAIN-SUFFIX,yt.be
   - DOMAIN-SUFFIX,ytimg.com
   - DOMAIN-SUFFIX,はじめよう.みんな

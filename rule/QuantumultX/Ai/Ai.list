@@ -133,6 +133,7 @@ HOST,servd-anthropic-website.b-cdn.net,Ai
 HOST,services.bingapis.com,Ai
 HOST,setup.workos.com,Ai
 HOST,static.cloudflareinsights.com,Ai
+HOST,stitch.googleapis.com,Ai
 HOST,sydney.bing.com,Ai
 HOST,us-central1-speechifymobile.cloudfunctions.net,Ai
 HOST,webchannel-alkalimakersuite-pa.clients.google.com,Ai
@@ -512,6 +513,7 @@ HOST-SUFFIX,spicywriter.com,Ai
 HOST-SUFFIX,stability.ai,Ai
 HOST-SUFFIX,stableaudio.com,Ai
 HOST-SUFFIX,statsigapi.net,Ai
+HOST-SUFFIX,stitch.google.com,Ai
 HOST-SUFFIX,stitch.withgoogle.com,Ai
 HOST-SUFFIX,stripe.com,Ai
 HOST-SUFFIX,sudowrite.com,Ai
