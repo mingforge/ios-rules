@@ -1,15 +1,15 @@
 # NAME: Apple
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-18 18:33:27
-# DOMAIN: 389
+# UPDATED: 2026-12-30 09:15:41
+# DOMAIN: 390
 # DOMAIN-KEYWORD: 0
 # DOMAIN-SUFFIX: 1831
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # PROCESS-NAME: 0
 # USER-AGENT: 0
-# TOTAL: 2220
+# TOTAL: 2221
 .100beatscheap.com
 .12diasdepresentesdeitunes.com
 .12diasderegalosdeitunes.cl
@@ -1677,6 +1677,7 @@ cvws.icloud-content.com
 dd-cdn.origin-apple.com.akadns.net
 dejavu.apple.com
 developer.apple.com
+device-config.pcms.apple.com
 devimages-cdn.apple.com
 devstreaming-cdn.apple.com
 discussionschinese.apple.com

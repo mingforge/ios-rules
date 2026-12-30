@@ -1,9 +1,9 @@
 # NAME: Baidu
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-24 07:59:23
-# HOST-SUFFIX: 376
-# TOTAL: 435
+# UPDATED: 2026-12-30 09:14:53
+# HOST-SUFFIX: 379
+# TOTAL: 438
 HOST-SUFFIX,17swan.com,Baidu
 HOST-SUFFIX,37swan.com,Baidu
 HOST-SUFFIX,91.com,Baidu
@@ -300,11 +300,13 @@ HOST-SUFFIX,afd.baidu.com,Baidu
 HOST-SUFFIX,afdconf.baidu.com,Baidu
 HOST-SUFFIX,aianno.cn,Baidu
 HOST-SUFFIX,aianno.com,Baidu
+HOST-SUFFIX,aipage.cn,Baidu
 HOST-SUFFIX,aiqiyicloud-mgmt.com,Baidu
 HOST-SUFFIX,aiqiyicloud.com,Baidu
 HOST-SUFFIX,aiqiyicloud.net,Baidu
 HOST-SUFFIX,antpcdn.com,Baidu
 HOST-SUFFIX,baidu,Baidu
+HOST-SUFFIX,baiduyijian.com,Baidu
 HOST-SUFFIX,baifen.music.baidu.com,Baidu
 HOST-SUFFIX,baiying.com,Baidu
 HOST-SUFFIX,bzclk.baidu.com,Baidu
@@ -316,6 +318,7 @@ HOST-SUFFIX,cpro.baidu.com,Baidu
 HOST-SUFFIX,cpro.baidustatic.com,Baidu
 HOST-SUFFIX,cpu.baidu.com,Baidu
 HOST-SUFFIX,cstm.baidu.com,Baidu
+HOST-SUFFIX,cysuo.com,Baidu
 HOST-SUFFIX,drmcmm.baidu.com,Baidu
 HOST-SUFFIX,duiwai.baidu.com,Baidu
 HOST-SUFFIX,dup.baidustatic.com,Baidu

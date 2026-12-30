@@ -1,11 +1,11 @@
 # NAME: Alibaba
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-17 13:33:58
-# HOST-SUFFIX: 1537
+# UPDATED: 2026-12-30 09:14:53
+# HOST-SUFFIX: 1539
 # IP-CIDR: 139
 # IP6-CIDR: 9
-# TOTAL: 1692
+# TOTAL: 1694
 HOST-SUFFIX,10029.com,Alibaba
 HOST-SUFFIX,1688.com,Alibaba
 HOST-SUFFIX,17lai.org,Alibaba
@@ -1420,6 +1420,7 @@ HOST-SUFFIX,cainiao-inc.net,Alibaba
 HOST-SUFFIX,cainiaoyizhan.com,Alibaba
 HOST-SUFFIX,ccs.umeng.com,Alibaba
 HOST-SUFFIX,cn-beijing.aliyuncs.com,Alibaba
+HOST-SUFFIX,cn-beijing.maas.aliyuncs.com,Alibaba
 HOST-SUFFIX,cn-chengdu.aliyuncs.com,Alibaba
 HOST-SUFFIX,cn-guangzhou.aliyuncs.com,Alibaba
 HOST-SUFFIX,cn-hangzhou.aliyuncs.com,Alibaba
@@ -1429,6 +1430,7 @@ HOST-SUFFIX,cnlogs.umeng.com,Alibaba
 HOST-SUFFIX,cnlogs.umengcloud.com,Alibaba
 HOST-SUFFIX,cueme.cn,Alibaba
 HOST-SUFFIX,danniao.com,Alibaba
+HOST-SUFFIX,dashscope.aliyuncs.com,Alibaba
 HOST-SUFFIX,dianwoda.cn,Alibaba
 HOST-SUFFIX,dianwoda.com,Alibaba
 HOST-SUFFIX,dingstore.cn,Alibaba

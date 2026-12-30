@@ -22,6 +22,7 @@ name = Twitter
 1, 2400:6680:f000::/36
 1, 2606:1f80:f000::/36
 1, 2a04:9d40:f000::/36
+2, ads-api.twitter.com
 2, ads-twitter.com
 2, cms-twdigitalassets.com
 2, grok.com

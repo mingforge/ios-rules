@@ -1,10 +1,10 @@
 # NAME: Alibaba
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-18 18:33:35
-# DOMAIN-SUFFIX: 1537
+# UPDATED: 2026-12-30 09:15:52
+# DOMAIN-SUFFIX: 1539
 # IP-CIDR: 0
-# TOTAL: 1542
+# TOTAL: 1544
 .10029.com
 .1688.com
 .17lai.org
@@ -1363,6 +1363,7 @@ ykimg.alicdn.com
 .cainiaoyizhan.com
 .ccs.umeng.com
 .cn-beijing.aliyuncs.com
+.cn-beijing.maas.aliyuncs.com
 .cn-chengdu.aliyuncs.com
 .cn-guangzhou.aliyuncs.com
 .cn-hangzhou.aliyuncs.com
@@ -1372,6 +1373,7 @@ ykimg.alicdn.com
 .cnlogs.umengcloud.com
 .cueme.cn
 .danniao.com
+.dashscope.aliyuncs.com
 .dianwoda.cn
 .dianwoda.com
 .dingstore.cn

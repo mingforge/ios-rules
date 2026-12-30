@@ -4,6 +4,7 @@
 # NOTE: long-tail service; sources: v2fly category-social-media-!cn.
 HOST,adblogger.vk.com,SocialMediaGlobal
 HOST,adblogger.vk.ru,SocialMediaGlobal
+HOST,ads-api.twitter.com,SocialMediaGlobal
 HOST,ads.vk.com,SocialMediaGlobal
 HOST,ads.vk.ru,SocialMediaGlobal
 HOST,adv.vk.ru,SocialMediaGlobal
@@ -30,6 +31,7 @@ HOST-SUFFIX,acheterfollowersinstagram.com,SocialMediaGlobal
 HOST-SUFFIX,ads-twitter.com,SocialMediaGlobal
 HOST-SUFFIX,adv.vk.com,SocialMediaGlobal
 HOST-SUFFIX,advancediddetection.com,SocialMediaGlobal
+HOST-SUFFIX,alive.bar,SocialMediaGlobal
 HOST-SUFFIX,analytics.facebook.com,SocialMediaGlobal
 HOST-SUFFIX,analytics.vk.com,SocialMediaGlobal
 HOST-SUFFIX,apiok.ru,SocialMediaGlobal
@@ -582,6 +584,7 @@ HOST-SUFFIX,twttr.net,SocialMediaGlobal
 HOST-SUFFIX,twvid.com,SocialMediaGlobal
 HOST-SUFFIX,userapi.com,SocialMediaGlobal
 HOST-SUFFIX,userapi.ru,SocialMediaGlobal
+HOST-SUFFIX,utopia.cool,SocialMediaGlobal
 HOST-SUFFIX,viewpointsfromfacebook.com,SocialMediaGlobal
 HOST-SUFFIX,vine.co,SocialMediaGlobal
 HOST-SUFFIX,vk-analytics.ru,SocialMediaGlobal

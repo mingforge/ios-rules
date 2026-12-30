@@ -1,14 +1,14 @@
 # NAME: Google
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-29 10:47:55
+# UPDATED: 2026-12-30 09:14:53
 # HOST: 268
 # HOST-KEYWORD: 11
-# HOST-SUFFIX: 1186
+# HOST-SUFFIX: 1187
 # IP-CIDR: 4
 # IP6-CIDR: 1
 # USER-AGENT: 3
-# TOTAL: 1473
+# TOTAL: 1474
 HOST,clientservices.googleapis.com,Google
 HOST,crl.pki.goog,Google
 HOST,fonts.googleapis.com,Google
@@ -1097,6 +1097,7 @@ HOST-SUFFIX,goo,Google
 HOST-SUFFIX,goog,Google
 HOST-SUFFIX,google,Google
 HOST-SUFFIX,google-access.net,Google
+HOST-SUFFIX,google.ai,Google
 HOST-SUFFIX,google.co,Google
 HOST-SUFFIX,googleadapis.l.google.com,Google
 HOST-SUFFIX,googleads-cn.com,Google

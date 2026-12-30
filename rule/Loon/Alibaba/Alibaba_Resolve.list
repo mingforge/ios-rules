@@ -1,11 +1,11 @@
 # NAME: Alibaba
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-17 13:34:46
-# DOMAIN-SUFFIX: 1537
+# UPDATED: 2026-12-30 09:15:46
+# DOMAIN-SUFFIX: 1539
 # IP-CIDR: 139
 # IP-CIDR6: 9
-# TOTAL: 1692
+# TOTAL: 1694
 DOMAIN-SUFFIX,alibaba
 DOMAIN-SUFFIX,taobao
 DOMAIN-SUFFIX,tmall
@@ -446,6 +446,7 @@ DOMAIN-SUFFIX,cloudeagle.cn
 DOMAIN-SUFFIX,cloudhost.link
 DOMAIN-SUFFIX,cm.ipinyou.com
 DOMAIN-SUFFIX,cn-beijing.aliyuncs.com
+DOMAIN-SUFFIX,cn-beijing.maas.aliyuncs.com
 DOMAIN-SUFFIX,cn-chengdu.aliyuncs.com
 DOMAIN-SUFFIX,cn-guangzhou.aliyuncs.com
 DOMAIN-SUFFIX,cn-hangzhou.aliyuncs.com
@@ -466,6 +467,7 @@ DOMAIN-SUFFIX,d11a.com
 DOMAIN-SUFFIX,d22a.com
 DOMAIN-SUFFIX,damai.cn
 DOMAIN-SUFFIX,danniao.com
+DOMAIN-SUFFIX,dashscope.aliyuncs.com
 DOMAIN-SUFFIX,dawnjs.com
 DOMAIN-SUFFIX,dayu.com
 DOMAIN-SUFFIX,dayu.work

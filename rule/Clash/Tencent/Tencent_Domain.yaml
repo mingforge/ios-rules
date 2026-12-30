@@ -1,10 +1,10 @@
 # NAME: Tencent
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-18 18:33:04
-# DOMAIN-SUFFIX: 2753
+# UPDATED: 2026-12-30 09:15:07
+# DOMAIN-SUFFIX: 2755
 # IP-CIDR: 0
-# TOTAL: 2754
+# TOTAL: 2756
 payload:
   - '+.001dl.cn'
   - '+.002dl.cn'
@@ -2722,7 +2722,9 @@ payload:
   - '+.tcss.qq.com'
   - '+.teemo.cn'
   - '+.tencentcloud.com'
+  - '+.tencentcloudmaas.com'
   - '+.tencentgames.com'
+  - '+.tencentmaas.com'
   - '+.tencentmiying.com'
   - '+.tenpayglobal.com'
   - '+.theta.sogoucdn.com'

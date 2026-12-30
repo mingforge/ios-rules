@@ -1,11 +1,11 @@
 # NAME: ByteDance
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-21 07:08:41
-# HOST-SUFFIX: 1088
+# UPDATED: 2026-12-30 09:14:55
+# HOST-SUFFIX: 1093
 # IP-CIDR: 1
 # USER-AGENT: 1
-# TOTAL: 1129
+# TOTAL: 1134
 HOST-SUFFIX,2333333333333.com,ByteDance
 HOST-SUFFIX,365yg.com,ByteDance
 HOST-SUFFIX,activity-zhendingtech.com,ByteDance
@@ -429,6 +429,9 @@ HOST-SUFFIX,activity03.com,ByteDance
 HOST-SUFFIX,activity04.com,ByteDance
 HOST-SUFFIX,activity05.com,ByteDance
 HOST-SUFFIX,ad.toutiao.com,ByteDance
+HOST-SUFFIX,ads-api.tiktok.com,ByteDance
+HOST-SUFFIX,ads-sg.tiktok.com,ByteDance
+HOST-SUFFIX,ads.tiktok.com,ByteDance
 HOST-SUFFIX,ai-guardrail.com,ByteDance
 HOST-SUFFIX,ai-guardrail.com.cn,ByteDance
 HOST-SUFFIX,ai-kaleidoscope.com,ByteDance
@@ -438,6 +441,7 @@ HOST-SUFFIX,ali-api-test.net,ByteDance
 HOST-SUFFIX,ali-gtm-01.net,ByteDance
 HOST-SUFFIX,ali-gtm-pressure.com,ByteDance
 HOST-SUFFIX,ali-restore.net,ByteDance
+HOST-SUFFIX,analytics-sg.tiktok.com,ByteDance
 HOST-SUFFIX,analytics.tiktok.com,ByteDance
 HOST-SUFFIX,anycross.com,ByteDance
 HOST-SUFFIX,api-building.fun,ByteDance
@@ -639,6 +643,7 @@ HOST-SUFFIX,dbbuilding.fun,ByteDance
 HOST-SUFFIX,dig.bdurl.net,ByteDance
 HOST-SUFFIX,dola.com,ByteDance
 HOST-SUFFIX,doubao-dev.com,ByteDance
+HOST-SUFFIX,doubao.link,ByteDance
 HOST-SUFFIX,doubaoapps.com,ByteDance
 HOST-SUFFIX,doubaocdn.com,ByteDance
 HOST-SUFFIX,doubo03.com,ByteDance

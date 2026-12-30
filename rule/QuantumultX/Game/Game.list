@@ -1,12 +1,12 @@
 # NAME: Game
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-21 07:08:39
+# UPDATED: 2026-12-30 09:14:55
 # HOST: 120
 # HOST-KEYWORD: 16
-# HOST-SUFFIX: 1219
+# HOST-SUFFIX: 1220
 # IP-CIDR: 58
-# TOTAL: 1415
+# TOTAL: 1416
 HOST,eaasserts-a.akamaihd.net,Game
 HOST,originasserts.akamaized.net,Game
 HOST,gog.salesmanago.com,Game
@@ -1267,6 +1267,7 @@ HOST-SUFFIX,spyrothedragon.com,Game
 HOST-SUFFIX,squadbusters.com,Game
 HOST-SUFFIX,star-conflict.com,Game
 HOST-SUFFIX,stargazer-games.com,Game
+HOST-SUFFIX,starrails.com,Game
 HOST-SUFFIX,steamdb.info,Game
 HOST-SUFFIX,steaminventoryhelper.com,Game
 HOST-SUFFIX,steamos.cloud,Game

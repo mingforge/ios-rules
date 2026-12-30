@@ -52,6 +52,7 @@ HOST-SUFFIX,gemini.google.com,Proxy
 HOST-SUFFIX,gemini.gstatic.com,Proxy
 HOST-SUFFIX,gemma.ai,Proxy
 HOST-SUFFIX,generativeai.google,Proxy
+HOST-SUFFIX,google.ai,Proxy
 HOST-SUFFIX,jules.google,Proxy
 HOST-SUFFIX,jules.google.com,Proxy
 HOST-SUFFIX,labs.google,Proxy

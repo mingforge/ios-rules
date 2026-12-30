@@ -1,9 +1,9 @@
 # NAME: Cryptocurrency
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-25 07:57:18
-# HOST-SUFFIX: 256
-# TOTAL: 264
+# UPDATED: 2026-12-30 09:14:58
+# HOST-SUFFIX: 257
+# TOTAL: 265
 HOST-SUFFIX,aex.com,Cryptocurrency
 HOST-SUFFIX,aicoin.com,Cryptocurrency
 HOST-SUFFIX,aimoon.com,Cryptocurrency
@@ -204,6 +204,7 @@ HOST-SUFFIX,mexc.co,Cryptocurrency
 HOST-SUFFIX,mexc.com,Cryptocurrency
 HOST-SUFFIX,mexcsensors.com,Cryptocurrency
 HOST-SUFFIX,mytokenapi.com,Cryptocurrency
+HOST-SUFFIX,nano.org,Cryptocurrency
 HOST-SUFFIX,nexo.com,Cryptocurrency
 HOST-SUFFIX,nexo.io,Cryptocurrency
 HOST-SUFFIX,nftstatic.com,Cryptocurrency

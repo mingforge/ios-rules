@@ -29,11 +29,13 @@ HOST-SUFFIX,atanx2.alicdn.com,Proxy
 HOST-SUFFIX,baichuan-sdk.alicdn.com,Proxy
 HOST-SUFFIX,cdngslb.com,Proxy
 HOST-SUFFIX,cn-beijing.aliyuncs.com,Proxy
+HOST-SUFFIX,cn-beijing.maas.aliyuncs.com,Proxy
 HOST-SUFFIX,cn-chengdu.aliyuncs.com,Proxy
 HOST-SUFFIX,cn-guangzhou.aliyuncs.com,Proxy
 HOST-SUFFIX,cn-hangzhou.aliyuncs.com,Proxy
 HOST-SUFFIX,cn-hongkong.aliyuncs.com,Proxy
 HOST-SUFFIX,cn-shanghai.aliyuncs.com,Proxy
+HOST-SUFFIX,dashscope.aliyuncs.com,Proxy
 HOST-SUFFIX,fcapp.run,Proxy
 HOST-SUFFIX,hichina.com,Proxy
 HOST-SUFFIX,hotfix-api.aliyuncs.com,Proxy

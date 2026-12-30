@@ -27,11 +27,13 @@ name = aliyun
 2, baichuan-sdk.alicdn.com
 2, cdngslb.com
 2, cn-beijing.aliyuncs.com
+2, cn-beijing.maas.aliyuncs.com
 2, cn-chengdu.aliyuncs.com
 2, cn-guangzhou.aliyuncs.com
 2, cn-hangzhou.aliyuncs.com
 2, cn-hongkong.aliyuncs.com
 2, cn-shanghai.aliyuncs.com
+2, dashscope.aliyuncs.com
 2, fcapp.run
 2, hichina.com
 2, hotfix-api.aliyuncs.com

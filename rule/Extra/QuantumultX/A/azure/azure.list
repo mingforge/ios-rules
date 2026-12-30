@@ -4,8 +4,6 @@
 # NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
 HOST,azure.microsoft.com,Proxy
 HOST,azuremarketplace.microsoft.com,Proxy
-HOST,dc.applicationinsights.azure.com,Proxy
-HOST,live.applicationinsights.azure.com,Proxy
 HOST-SUFFIX,21vbc.com,Proxy
 HOST-SUFFIX,21vbluecloud.com,Proxy
 HOST-SUFFIX,21vbluecloud.net,Proxy
@@ -13,6 +11,7 @@ HOST-SUFFIX,aadrm.cn,Proxy
 HOST-SUFFIX,aadrm.com,Proxy
 HOST-SUFFIX,aggresmart.com,Proxy
 HOST-SUFFIX,apihub-internal.cn,Proxy
+HOST-SUFFIX,applicationinsights.azure.com,Proxy
 HOST-SUFFIX,appserviceenvironment.cn,Proxy
 HOST-SUFFIX,azchcdna.com,Proxy
 HOST-SUFFIX,azchcdnb.com,Proxy
@@ -80,6 +79,7 @@ HOST-SUFFIX,azurecosmosdb.info,Proxy
 HOST-SUFFIX,azurecosmosdb.net,Proxy
 HOST-SUFFIX,azurecr-test.cn,Proxy
 HOST-SUFFIX,azurecr.cn,Proxy
+HOST-SUFFIX,azurecr.io,Proxy
 HOST-SUFFIX,azuredatabricks.net,Proxy
 HOST-SUFFIX,azuredevopslaunch.com,Proxy
 HOST-SUFFIX,azuredigitaltwin.com,Proxy
@@ -122,7 +122,7 @@ HOST-SUFFIX,cosmosdb.net,Proxy
 HOST-SUFFIX,devopsms.com,Proxy
 HOST-SUFFIX,gotcosmos.com,Proxy
 HOST-SUFFIX,hdinsightservices.cn,Proxy
-HOST-SUFFIX,in.applicationinsights.azure.com,Proxy
+HOST-SUFFIX,int-azure-api.net,Proxy
 HOST-SUFFIX,management-azure-devices-int.net,Proxy
 HOST-SUFFIX,management-azure-devices-provisioning.cn,Proxy
 HOST-SUFFIX,management-azure-devices.cn,Proxy

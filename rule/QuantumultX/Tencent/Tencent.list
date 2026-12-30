@@ -1,11 +1,11 @@
 # NAME: Tencent
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-17 13:33:59
-# HOST-SUFFIX: 2753
+# UPDATED: 2026-12-30 09:14:55
+# HOST-SUFFIX: 2755
 # IP-CIDR: 24
 # USER-AGENT: 5
-# TOTAL: 2783
+# TOTAL: 2785
 HOST-SUFFIX,001dl.cn,Tencent
 HOST-SUFFIX,002dl.cn,Tencent
 HOST-SUFFIX,003dl.cn,Tencent
@@ -2747,7 +2747,9 @@ HOST-SUFFIX,tajs.qq.com,Tencent
 HOST-SUFFIX,tcss.qq.com,Tencent
 HOST-SUFFIX,teemo.cn,Tencent
 HOST-SUFFIX,tencentcloud.com,Tencent
+HOST-SUFFIX,tencentcloudmaas.com,Tencent
 HOST-SUFFIX,tencentgames.com,Tencent
+HOST-SUFFIX,tencentmaas.com,Tencent
 HOST-SUFFIX,tencentmiying.com,Tencent
 HOST-SUFFIX,tenpayglobal.com,Tencent
 HOST-SUFFIX,theta.sogoucdn.com,Tencent

@@ -1,9 +1,9 @@
 # NAME: Developer
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-25 07:57:15
-# HOST-SUFFIX: 674
-# TOTAL: 770
+# UPDATED: 2026-12-30 09:14:55
+# HOST-SUFFIX: 675
+# TOTAL: 753
 HOST-SUFFIX,apple-cloudkit.com,Developer
 HOST-SUFFIX,apple-mapkit.com,Developer
 HOST-SUFFIX,apple.com.akadns.net,Developer
@@ -140,30 +140,12 @@ HOST,p-events-delivery.akamaized.net,Developer
 HOST,packages.microsoft.com,Developer
 HOST,poshtestgallery.cloudapp.net,Developer
 HOST,production-copilot-host-westus.webpubsub.azure.com,Developer
-HOST,productionresultssa0.blob.core.windows.net,Developer
-HOST,productionresultssa1.blob.core.windows.net,Developer
-HOST,productionresultssa10.blob.core.windows.net,Developer
-HOST,productionresultssa11.blob.core.windows.net,Developer
-HOST,productionresultssa12.blob.core.windows.net,Developer
-HOST,productionresultssa13.blob.core.windows.net,Developer
-HOST,productionresultssa14.blob.core.windows.net,Developer
-HOST,productionresultssa15.blob.core.windows.net,Developer
-HOST,productionresultssa16.blob.core.windows.net,Developer
-HOST,productionresultssa17.blob.core.windows.net,Developer
-HOST,productionresultssa18.blob.core.windows.net,Developer
-HOST,productionresultssa19.blob.core.windows.net,Developer
-HOST,productionresultssa2.blob.core.windows.net,Developer
-HOST,productionresultssa3.blob.core.windows.net,Developer
-HOST,productionresultssa4.blob.core.windows.net,Developer
-HOST,productionresultssa5.blob.core.windows.net,Developer
-HOST,productionresultssa6.blob.core.windows.net,Developer
-HOST,productionresultssa7.blob.core.windows.net,Developer
-HOST,productionresultssa8.blob.core.windows.net,Developer
-HOST,productionresultssa9.blob.core.windows.net,Developer
 HOST,psg-int-centralus.cloudapp.net,Developer
 HOST,psg-int-eastus.cloudapp.net,Developer
 HOST,rink.hockeyapp.net,Developer
 HOST,rt.services.visualstudio.com,Developer
+HOST,stats.wordpress.com,Developer
+HOST,stats.wp.com,Developer
 HOST,sundry-star-net-geo.trafficmanager.net,Developer
 HOST,update.crashlytics.com,Developer
 HOST,vscode-sync-insiders.trafficmanager.net,Developer
@@ -203,6 +185,7 @@ HOST-SUFFIX,artixlinux.org,Developer
 HOST-SUFFIX,askubuntu.com,Developer
 HOST-SUFFIX,atom.io,Developer
 HOST-SUFFIX,atscaleconference.com,Developer
+HOST-SUFFIX,azurecr.cn,Developer
 HOST-SUFFIX,azurecr.io,Developer
 HOST-SUFFIX,badgen.net,Developer
 HOST-SUFFIX,bintray.com,Developer

@@ -42,6 +42,7 @@
 *.api-access.com
 *.api.moji.com
 *.api.weibo.*
+*.api.x
 *.baidu.com
 *.benlailife.com
 *.bilibili.com
@@ -183,7 +184,6 @@
 1314zhilv.com
 139.199.240.84
 162.14.157.*
-180.76.76.200
 182.92.244.70
 39.108.85.131
 3dd0be8a-54fe-43ff-a0e7-f670c4f20432.bspapp.com
@@ -417,6 +417,7 @@ api.weibo.com
 api.wfdata.club
 api.winbull8.com
 api.wmpvp.com
+api.x.com
 api.xbxxhz.com
 api.xiachufang.com
 api.xiaoheihe.cn

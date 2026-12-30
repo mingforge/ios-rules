@@ -2,6 +2,7 @@
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
 # NOTE: long-tail service; sources: v2fly category-container.
+DOMAIN-SUFFIX,azurecr.cn
 DOMAIN-SUFFIX,azurecr.io
 DOMAIN-SUFFIX,docker.io
 DOMAIN-SUFFIX,ecr.aws

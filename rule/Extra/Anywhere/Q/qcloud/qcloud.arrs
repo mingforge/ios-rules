@@ -295,6 +295,7 @@ name = qcloud
 2, tencentcloudapi.com
 2, tencentcloudclub.com
 2, tencentcloudcr.com
+2, tencentcloudmaas.com
 2, tencentcloudmarket.com
 2, tencentcloudns.com
 2, tencentcloudsec.com
@@ -313,6 +314,7 @@ name = qcloud
 2, tencentelasticsearch.com
 2, tencentid.com
 2, tencentidentity.com
+2, tencentmaas.com
 2, tencentproxy.com
 2, tencentrio.com
 2, tencenttid.com
