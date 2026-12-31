@@ -1,12 +1,12 @@
 # NAME: Alibaba
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-30 09:15:01
-# DOMAIN-SUFFIX: 1539
+# UPDATED: 2026-12-31 08:56:00
+# DOMAIN-SUFFIX: 1540
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # PROCESS-NAME: 0
-# TOTAL: 1544
+# TOTAL: 1545
 +.10029.com
 +.1688.com
 +.17lai.org
@@ -1387,6 +1387,7 @@ ykimg.alicdn.com
 +.duanqu.com
 +.e.stat.ykimg.com
 +.e8h2ty.tdum.alibaba.com
++.effirst.com
 +.ele.to
 +.eleme.com.cn
 +.eleme.io

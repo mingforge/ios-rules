@@ -11,6 +11,7 @@
 %APPEND% api.maoyan.com
 %APPEND% api.zhihu.com
 %APPEND% api2.yaduo.com
+%APPEND% apiproxy.zuche.com
 %APPEND% app.homeinns.com
 %APPEND% bdp-api.bkchina.cn
 %APPEND% capi.lkcoffee.com

@@ -1,9 +1,9 @@
 # NAME: Developer
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-30 09:14:55
-# HOST-SUFFIX: 675
-# TOTAL: 753
+# UPDATED: 2026-12-31 08:55:55
+# HOST-SUFFIX: 676
+# TOTAL: 754
 HOST-SUFFIX,apple-cloudkit.com,Developer
 HOST-SUFFIX,apple-mapkit.com,Developer
 HOST-SUFFIX,apple.com.akadns.net,Developer
@@ -553,6 +553,7 @@ HOST-SUFFIX,poshtestgallery.com,Developer
 HOST-SUFFIX,postgresql.org,Developer
 HOST-SUFFIX,postman.com,Developer
 HOST-SUFFIX,prd-lender.cdp.internal.unity3d.com,Developer
+HOST-SUFFIX,protobuf.dev,Developer
 HOST-SUFFIX,pub.dev,Developer
 HOST-SUFFIX,putty.org,Developer
 HOST-SUFFIX,pwabuilder.com,Developer

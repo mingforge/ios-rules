@@ -1,12 +1,12 @@
 # NAME: Alibaba
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-30 09:15:01
-# DOMAIN-SUFFIX: 1539
+# UPDATED: 2026-12-31 08:56:00
+# DOMAIN-SUFFIX: 1540
 # IP-CIDR: 139
 # IP-CIDR6: 9
 # PROCESS-NAME: 1
-# TOTAL: 1693
+# TOTAL: 1694
 payload:
   - DOMAIN-SUFFIX,10029.com
   - DOMAIN-SUFFIX,1688.com
@@ -1443,6 +1443,7 @@ payload:
   - DOMAIN-SUFFIX,duanqu.com
   - DOMAIN-SUFFIX,e.stat.ykimg.com
   - DOMAIN-SUFFIX,e8h2ty.tdum.alibaba.com
+  - DOMAIN-SUFFIX,effirst.com
   - DOMAIN-SUFFIX,ele.to
   - DOMAIN-SUFFIX,eleme.com.cn
   - DOMAIN-SUFFIX,eleme.io

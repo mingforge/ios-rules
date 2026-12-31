@@ -1,12 +1,12 @@
 # NAME: Game
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-30 09:14:55
+# UPDATED: 2026-12-31 08:55:54
 # HOST: 120
 # HOST-KEYWORD: 16
-# HOST-SUFFIX: 1220
+# HOST-SUFFIX: 1221
 # IP-CIDR: 58
-# TOTAL: 1416
+# TOTAL: 1417
 HOST,eaasserts-a.akamaihd.net,Game
 HOST,originasserts.akamaized.net,Game
 HOST,gog.salesmanago.com,Game
@@ -848,6 +848,7 @@ HOST-SUFFIX,blox.com,Game
 HOST-SUFFIX,bluearchive-cn.com,Game
 HOST-SUFFIX,bluearchive.jp,Game
 HOST-SUFFIX,bluearchive.nexon.com,Game
+HOST-SUFFIX,blzstatic.com,Game
 HOST-SUFFIX,bohemia.net,Game
 HOST-SUFFIX,boombeach.com,Game
 HOST-SUFFIX,brawlstars.cn,Game

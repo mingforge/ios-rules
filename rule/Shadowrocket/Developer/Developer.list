@@ -1,9 +1,9 @@
 # NAME: Developer
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-30 09:15:54
-# DOMAIN-SUFFIX: 675
-# TOTAL: 753
+# UPDATED: 2026-12-31 08:56:43
+# DOMAIN-SUFFIX: 676
+# TOTAL: 754
 DOMAIN-SUFFIX,apple-cloudkit.com
 DOMAIN-SUFFIX,apple-mapkit.com
 DOMAIN-SUFFIX,apple.com.akadns.net
@@ -553,6 +553,7 @@ DOMAIN-SUFFIX,poshtestgallery.com
 DOMAIN-SUFFIX,postgresql.org
 DOMAIN-SUFFIX,postman.com
 DOMAIN-SUFFIX,prd-lender.cdp.internal.unity3d.com
+DOMAIN-SUFFIX,protobuf.dev
 DOMAIN-SUFFIX,pub.dev
 DOMAIN-SUFFIX,putty.org
 DOMAIN-SUFFIX,pwabuilder.com

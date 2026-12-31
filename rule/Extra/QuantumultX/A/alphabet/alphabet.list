@@ -277,6 +277,7 @@ HOST-SUFFIX,admeld.com,Proxy
 HOST-SUFFIX,admob-cn.com,Proxy
 HOST-SUFFIX,admob.com,Proxy
 HOST-SUFFIX,ads.youtube.com,Proxy
+HOST-SUFFIX,adsbygoogle.com,Proxy
 HOST-SUFFIX,adsense.com,Proxy
 HOST-SUFFIX,adsensecustomsearchads.com,Proxy
 HOST-SUFFIX,adsenseformobileapps.com,Proxy
@@ -758,6 +759,7 @@ HOST-SUFFIX,googleearth.com,Proxy
 HOST-SUFFIX,googlefiber.com,Proxy
 HOST-SUFFIX,googlefiber.net,Proxy
 HOST-SUFFIX,googlefinland.com,Proxy
+HOST-SUFFIX,googlegroups.com,Proxy
 HOST-SUFFIX,googlemail.com,Proxy
 HOST-SUFFIX,googlemaps.com,Proxy
 HOST-SUFFIX,googleoptimize-cn.com,Proxy

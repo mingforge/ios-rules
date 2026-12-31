@@ -1639,6 +1639,10 @@
   "date": "2026-12-12",
   "sha256": "bf04f733341ca0f049a61aa56240d60a868c6f0748c545f639ab7993cb19a616"
  },
+ "rewrite/小象超市-xingjiu29.snippet": {
+  "date": "2026-12-31",
+  "sha256": "416ee8d914c3ab97e5ab99376be938776837441a5afa7c938a13d9a0fa708d2d"
+ },
  "rewrite/小象超市.snippet": {
   "date": "2026-12-12",
   "sha256": "d9e34fabd2de3febb09e03af8e5e0237593cd339e1dfeb1f9d5ddb297bd1de90"
@@ -2534,6 +2538,10 @@
  "rewrite/知乎.snippet": {
   "date": "2026-12-12",
   "sha256": "24db62a560f92b0f299f6ddb7c1d736719c05673f0cd81d110a13438bb56f2e7"
+ },
+ "rewrite/神州租车-xingjiu29.snippet": {
+  "date": "2026-12-31",
+  "sha256": "741f96911b266294b739fa657a92b3e9279e62f5dea716df3d10e5f1463fd1aa"
  },
  "rewrite/神舟汽车.snippet": {
   "date": "2026-12-12",
