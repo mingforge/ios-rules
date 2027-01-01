@@ -1,9 +1,9 @@
 # NAME: iFlytek
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-17 13:33:58
-# HOST-SUFFIX: 152
-# TOTAL: 165
+# UPDATED: 2027-01-01 09:15:10
+# HOST-SUFFIX: 155
+# TOTAL: 168
 HOST-SUFFIX,4006806555.com,iFlytek
 HOST-SUFFIX,51diyring.com,iFlytek
 HOST-SUFFIX,51lesheng.cn,iFlytek
@@ -171,4 +171,7 @@ HOST,sso.xfyun.cn,iFlytek
 HOST,xingchen-api.xf-yun.com,iFlytek
 HOST,xinghuo.xfyun.cn,iFlytek
 HOST-SUFFIX,ets100.com,iFlytek
+HOST-SUFFIX,iflyhealth.com,iFlytek
+HOST-SUFFIX,iflypix.com,iFlytek
+HOST-SUFFIX,xunfeihealthcare.com,iFlytek
 # ===== END AUTO-MERGED =====

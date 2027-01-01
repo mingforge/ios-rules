@@ -1,12 +1,12 @@
 # NAME: Game
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-31 08:55:54
+# UPDATED: 2027-01-01 09:15:14
 # HOST: 120
 # HOST-KEYWORD: 16
-# HOST-SUFFIX: 1221
+# HOST-SUFFIX: 1223
 # IP-CIDR: 58
-# TOTAL: 1417
+# TOTAL: 1419
 HOST,eaasserts-a.akamaihd.net,Game
 HOST,originasserts.akamaized.net,Game
 HOST,gog.salesmanago.com,Game
@@ -996,6 +996,7 @@ HOST-SUFFIX,huanle.com,Game
 HOST-SUFFIX,humancoexperience.com,Game
 HOST-SUFFIX,hycdn.cn,Game
 HOST-SUFFIX,hycdn.com,Game
+HOST-SUFFIX,hyhudong.com,Game
 HOST-SUFFIX,hypergryph.cn,Game
 HOST-SUFFIX,hypergryph.com,Game
 HOST-SUFFIX,hypergryph.com.cn,Game
@@ -1069,6 +1070,7 @@ HOST-SUFFIX,mail4399.com,Game
 HOST-SUFFIX,maimai.wahlap.com,Game
 HOST-SUFFIX,maindown4399.com,Game
 HOST-SUFFIX,makearmanotwar.com,Game
+HOST-SUFFIX,manjuu.com,Game
 HOST-SUFFIX,masteroforion.com,Game
 HOST-SUFFIX,me4399.com,Game
 HOST-SUFFIX,metalrevolution.com,Game

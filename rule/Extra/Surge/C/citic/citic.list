@@ -2,10 +2,12 @@
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
 # NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+DOMAIN-SUFFIX,aibank.com
 DOMAIN-SUFFIX,cfc108.com
 DOMAIN-SUFFIX,chinaamc.com
 DOMAIN-SUFFIX,citic
 DOMAIN-SUFFIX,citic-prudential.com.cn
+DOMAIN-SUFFIX,citicaibank.cn
 DOMAIN-SUFFIX,citicbank.com
 DOMAIN-SUFFIX,citiccapital.com
 DOMAIN-SUFFIX,citiciam.com

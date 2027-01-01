@@ -1,0 +1,18 @@
+# NAME: kingdee
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,apusic.com,Proxy
+HOST-SUFFIX,bigdataxy.com,Proxy
+HOST-SUFFIX,cargeer.com,Proxy
+HOST-SUFFIX,guanyiyun.com,Proxy
+HOST-SUFFIX,jdy.com,Proxy
+HOST-SUFFIX,kdfpy.com,Proxy
+HOST-SUFFIX,kdzwy.com,Proxy
+HOST-SUFFIX,kingdee.com,Proxy
+HOST-SUFFIX,kingdeect.com,Proxy
+HOST-SUFFIX,kingdeepay.com,Proxy
+HOST-SUFFIX,wojiacloud.com,Proxy
+HOST-SUFFIX,yundeeiot.com,Proxy
+HOST-SUFFIX,yunzhijia.com,Proxy
+HOST-SUFFIX,zhihuiji.cn,Proxy

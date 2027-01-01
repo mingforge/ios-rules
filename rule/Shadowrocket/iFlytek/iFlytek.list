@@ -1,9 +1,9 @@
 # NAME: iFlytek
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-17 13:34:51
-# DOMAIN-SUFFIX: 152
-# TOTAL: 165
+# UPDATED: 2027-01-01 09:15:01
+# DOMAIN-SUFFIX: 155
+# TOTAL: 168
 DOMAIN-SUFFIX,4006806555.com
 DOMAIN-SUFFIX,51diyring.com
 DOMAIN-SUFFIX,51lesheng.cn
@@ -171,4 +171,7 @@ DOMAIN,sso.xfyun.cn
 DOMAIN,xingchen-api.xf-yun.com
 DOMAIN,xinghuo.xfyun.cn
 DOMAIN-SUFFIX,ets100.com
+DOMAIN-SUFFIX,iflyhealth.com
+DOMAIN-SUFFIX,iflypix.com
+DOMAIN-SUFFIX,xunfeihealthcare.com
 # ===== END AUTO-MERGED =====

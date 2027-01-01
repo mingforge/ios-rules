@@ -27,6 +27,7 @@ name = Ai
 2, aisandbox-pa-webchannel.clients6.google.com
 2, aisandbox-pa.googleapis.com
 2, aistudio.google.com
+2, akool.com
 2, aleph-alpha.com
 2, algolia.net
 2, alkalicore-pa.clients.google.com
@@ -47,6 +48,7 @@ name = Ai
 2, anthropic.com.cdn.cloudflare.net
 2, anthropic.com.cn
 2, anthropic.team
+2, antigravity-cli-auto-updater-974169037036.us-central1.run.app
 2, antigravity-pa.googleapis.com
 2, antigravity-unleash.goog
 2, antigravity.google
@@ -67,8 +69,11 @@ name = Ai
 2, appsgenaiserver-pa.clients6.google.com
 2, appsgenaiserver-pa.googleapis.com
 2, ar-genai.graph.meta.com
+2, arcads.ai
 2, arena.ai
 2, arkoselabs.com
+2, arpeggi-prod-public.s3.us-west-2.amazonaws.com
+2, arpeggi.io
 2, artbreeder.com
 2, artificialanalysis.ai
 2, assemblyai.com
@@ -87,8 +92,10 @@ name = Ai
 2, bing-shopping.microsoft-falcon.io
 2, blackforestlabs.ai
 2, bolt.new
+2, boomy.com
 2, browser-intake-datadoghq.com
 2, build.nvidia.com
+2, captions-cdn.xyz
 2, captions.ai
 2, cartesia.ai
 2, cdn-luma.com
@@ -165,6 +172,7 @@ name = Ai
 2, copilotprodattachments.blob.core.windows.net
 2, copy.ai
 2, coze.com
+2, creatify.ai
 2, crewai.com
 2, crixet.com
 2, cursor-cdn.com
@@ -173,6 +181,10 @@ name = Ai
 2, cursorapi.com
 2, cursorvm.com
 2, customer.prod.willow606.com
+2, d-id-animations-prod.s3.us-west-2.amazonaws.com
+2, d-id-clips-prod.s3.us-west-2.amazonaws.com
+2, d-id-public-bucket.s3.us-west-2.amazonaws.com
+2, d-id-talks-prod.s3.us-west-2.amazonaws.com
 2, d-id.com
 2, daily-cloudcode-pa.googleapis.com
 2, deepgram.com
@@ -220,6 +232,8 @@ name = Ai
 2, firefly.adobe.io
 2, fireworks.ai
 2, fliki.ai
+2, flora.ai
+2, florafauna.ai
 2, flow.google
 2, flow.google.com
 2, flowmusic.app
@@ -291,6 +305,7 @@ name = Ai
 2, invideo.io
 2, jasper.ai
 2, jetbrains.ai
+2, jetski-webchannel.googleapis.com
 2, js.stripe.com
 2, jules.google
 2, jules.google.com
@@ -300,6 +315,8 @@ name = Ai
 2, kilocode.ai
 2, kimi.ai
 2, kiro.dev
+2, kits.ai
+2, kitsstorage.com
 2, kling.ai
 2, krea.ai
 2, labs.google
@@ -310,6 +327,7 @@ name = Ai
 2, langsmith.com
 2, launchdarkly.com
 2, leonardo.ai
+2, lh3.googleusercontent.com
 2, lindy.ai
 2, liquid.ai
 2, livekit.cloud
@@ -350,6 +368,7 @@ name = Ai
 2, midjourney.com
 2, mindstudio.ai
 2, minimax.io
+2, mirage.app
 2, mistral.ai
 2, modal.com
 2, modelcontextprotocol.com
@@ -358,6 +377,7 @@ name = Ai
 2, modelcontextprotocol.org
 2, moonshot.ai
 2, mozilla.ai
+2, mubert.com
 2, murf.ai
 2, muse.ai
 2, node.hatch.one
@@ -404,6 +424,7 @@ name = Ai
 2, openrouter.ai
 2, openspec.dev
 2, opncd.ai
+2, opus.pro
 2, origin-tracker.githubusercontent.com
 2, otter.ai
 2, oystermercury.top
@@ -486,6 +507,8 @@ name = Ai
 2, stitch.googleapis.com
 2, stitch.withgoogle.com
 2, stripe.com
+2, submagic.co
+2, submagic.pro
 2, sudowrite.com
 2, suno.ai
 2, suno.com
@@ -521,6 +544,8 @@ name = Ai
 2, wandb.ai
 2, wandb.com
 2, warp.dev
+2, weave.figma.com
+2, weavy.ai
 2, webchannel-alkalimakersuite-pa.clients.google.com
 2, webchannel-alkalimakersuite-pa.clients6.google.com
 2, wellsaid.io

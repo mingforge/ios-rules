@@ -1,0 +1,13 @@
+# NAME: xinhua
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,cnfin.com,Proxy
+HOST-SUFFIX,mcndata.cn,Proxy
+HOST-SUFFIX,news.cn,Proxy
+HOST-SUFFIX,newscdn.cn,Proxy
+HOST-SUFFIX,newsimg.cn,Proxy
+HOST-SUFFIX,shuwen.com,Proxy
+HOST-SUFFIX,xinhuanet.com,Proxy
+HOST-SUFFIX,xinhuaxmt.com,Proxy
+HOST-SUFFIX,xinhuazhiyun.com,Proxy

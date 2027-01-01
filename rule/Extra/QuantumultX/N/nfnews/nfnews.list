@@ -1,0 +1,11 @@
+# NAME: nfnews
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: no main-directory service existed for this app; kept in the Extra layer (rule/Extra/) so the main directories stay browsable. QX policy defaults to Proxy (see rule/MANIFEST.md).
+HOST-SUFFIX,infzm.com,Proxy
+HOST-SUFFIX,nfncb.cn,Proxy
+HOST-SUFFIX,nfnews.com,Proxy
+HOST-SUFFIX,nfpeople.com,Proxy
+HOST-SUFFIX,nfzmy.com,Proxy
+HOST-SUFFIX,oeeee.com,Proxy
+HOST-SUFFIX,southcn.com,Proxy

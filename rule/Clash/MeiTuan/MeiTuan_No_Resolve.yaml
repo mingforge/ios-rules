@@ -1,9 +1,9 @@
 # NAME: MeiTuan
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-17 13:34:12
-# DOMAIN-SUFFIX: 19
-# TOTAL: 19
+# UPDATED: 2027-01-01 09:15:37
+# DOMAIN-SUFFIX: 21
+# TOTAL: 21
 payload:
   - DOMAIN-SUFFIX,dianping.com
   - DOMAIN-SUFFIX,maoyan.com
@@ -26,4 +26,6 @@ payload:
   - DOMAIN-SUFFIX,ddxq.mobi
   - DOMAIN-SUFFIX,dpfile.com
   - DOMAIN-SUFFIX,imaicai.mobi
+  - DOMAIN-SUFFIX,mt.cn
+  - DOMAIN-SUFFIX,qiandai.com
 # ===== END AUTO-MERGED =====
